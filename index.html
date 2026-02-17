@@ -1,0 +1,908 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Wild Fang Esports | Unleash the Beast</title>
+  <meta name="description" content="Wild Fang is a professional esports organization competing at the highest level. Join our community of elite gamers, watch live streams, and follow our tournament journey.">
+  <meta name="keywords" content="Wild Fang esports, professional gaming team, esports tournament, competitive gaming, esports roster, gaming organization, esports sponsorship, tryouts">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;500;600;700&family=Orbitron:wght@400;700;900&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <a href="#home" class="nav-logo">WILD<span>FANG</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#roster">Roster</a></li>
+      <li><a href="#tournaments">Tournaments</a></li>
+      <li><a href="#media">Media</a></li>
+      <li><a href="#streams">Streams</a></li>
+      <li><a href="#sponsors">Sponsors</a></li>
+      <li><a href="#merch">Merch</a></li>
+      <li><a href="#join">Join Us</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <button class="hamburger" onclick="toggleMenu()" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="#home" onclick="toggleMenu()">Home</a>
+    <a href="#about" onclick="toggleMenu()">About</a>
+    <a href="#roster" onclick="toggleMenu()">Roster</a>
+    <a href="#tournaments" onclick="toggleMenu()">Tournaments</a>
+    <a href="#media" onclick="toggleMenu()">Media</a>
+    <a href="#streams" onclick="toggleMenu()">Streams</a>
+    <a href="#sponsors" onclick="toggleMenu()">Sponsors</a>
+    <a href="#merch" onclick="toggleMenu()">Merch</a>
+    <a href="#join" onclick="toggleMenu()">Join Us</a>
+    <a href="#contact" onclick="toggleMenu()">Contact</a>
+  </div>
+
+  <!-- HERO -->
+  <section id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-scanline"></div>
+    <div class="particles" id="particles"></div>
+    <div class="hero-content">
+      <div class="hero-badge">Professional Esports Organization · Est. 2022</div>
+      <h1 class="hero-logo-text glitch">
+        <span class="w">WILD</span><br><span class="f">FANG</span>
+      </h1>
+      <div class="hero-tagline">// UNLEASH THE BEAST</div>
+      <p class="hero-sub">
+        Forged in competition. Driven by precision. Wild Fang is where elite gamers become legends.
+      </p>
+      <div class="hero-btns">
+        <a href="#streams" class="btn btn-red">▶ Watch Matches</a>
+        <a href="#join" class="btn btn-outline">⚡ Join the Team</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="highlight-stripe">
+    <div class="stripe-item"><span class="dot">◆</span> Regional Champions 2024</div>
+    <div class="stripe-item"><span class="dot">◆</span> 5 Elite Players</div>
+    <div class="stripe-item"><span class="dot">◆</span> $45,000+ Prize Earnings</div>
+    <div class="stripe-item"><span class="dot">◆</span> Tournament Win Rate: 73%</div>
+    <div class="stripe-item"><span class="dot">◆</span> 12 International Events</div>
+    <div class="stripe-item"><span class="dot">◆</span> Active Sponsors Onboard</div>
+    <div class="stripe-item"><span class="dot">◆</span> Regional Champions 2024</div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <div class="section-label">// 01 — Who We Are</div>
+        <h2 class="section-title">WE ARE <span class="accent">WILD FANG</span></h2>
+        <div class="section-divider"></div>
+        <p>
+          Wild Fang is a professional esports organization born from a singular obsession: winning. Founded in 2022, we've grown from a grassroots squad into one of the most formidable competitive gaming teams in the region.
+        </p>
+        <p>
+          Our players aren't just gamers — they're athletes, strategists, and entertainers who dedicate themselves to mastering every pixel, every frame, every decision. We compete across multiple titles, build communities, and create content that connects fans worldwide.
+        </p>
+        <p>
+          Wild Fang stands for discipline, unity, and the relentless pursuit of excellence. Every scrim, every tournament, every moment — we play to win.
+        </p>
+        <div class="about-stats">
+          <div class="stat-card reveal">
+            <div class="stat-num">73%</div>
+            <div class="stat-label">Win Rate</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-num">12</div>
+            <div class="stat-label">Tournaments</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-num">$45K+</div>
+            <div class="stat-label">Prize Earnings</div>
+          </div>
+          <div class="stat-card reveal">
+            <div class="stat-num">5</div>
+            <div class="stat-label">Elite Players</div>
+          </div>
+        </div>
+      </div>
+      <div class="about-visual reveal">
+        <div class="about-emblem">
+          <div class="emblem-inner">
+            WF
+            <small>EST. 2022</small>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ROSTER -->
+  <section id="roster">
+    <div class="section-center reveal">
+      <div class="section-label">// 02 — The Squad</div>
+      <h2 class="section-title">TEAM <span class="neon">ROSTER</span></h2>
+      <div class="section-divider"></div>
+    </div>
+    <div class="roster-grid">
+
+      <!-- GOTEN -->
+      <div class="player-card reveal">
+        <div class="player-avatar">
+          <div class="player-avatar-letter">G</div>
+        </div>
+        <div class="player-info">
+          <div class="player-tag">Goten</div>
+          <div class="player-role">In-Game Leader</div>
+          <div class="player-bio">
+            The tactical mastermind. Goten reads the battlefield like a chess grandmaster, calling plays that leave opponents scrambling. 3 years of competitive leadership experience.
+          </div>
+          <div class="player-social">
+            <a href="#" class="social-link">TW</a>
+            <a href="#" class="social-link">IG</a>
+            <a href="#" class="social-link">TWITCH</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SENSI -->
+      <div class="player-card reveal">
+        <div class="player-avatar" style="padding:0; overflow:hidden;">
+          <img src="https://tse2.mm.bing.net/th/id/OIP.dXJzy5RsVDrcFSaWuGB0ogHaHa?rs=1&pid=ImgDetMain&o=7&rm=3"
+            alt="Sensi — Wild Fang Sniper"
+            style="width:100%; height:100%; object-fit:cover; object-position:top; display:block; filter:saturate(1.1) contrast(1.05);">
+        </div>
+        <div class="player-info">
+          <div class="player-tag">Sensi</div>
+          <div class="player-role">Sniper / AWPer</div>
+          <div class="player-bio">
+            Cold, calculated, lethal. Sensi's long-range precision is unmatched. One bullet, one kill — this sharpshooter holds down angles that teams fear to push.
+          </div>
+          <div class="player-social">
+            <a href="#" class="social-link">TW</a>
+            <a href="#" class="social-link">IG</a>
+            <a href="https://www.youtube.com/@SENSEI-YouTube" target="_blank" class="social-link" style="color:var(--red);">▶ YT</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPRAYGOD -->
+      <div class="player-card reveal">
+        <div class="player-avatar">
+          <div class="player-avatar-letter">SG</div>
+        </div>
+        <div class="player-info">
+          <div class="player-tag">SprayGod</div>
+          <div class="player-role">Entry Fragger</div>
+          <div class="player-bio">
+            Chaos incarnate. SprayGod hits doors first, questions second. His aggressive entries and god-tier spray control create openings that set the whole team up for success.
+          </div>
+          <div class="player-social">
+            <a href="#" class="social-link">TW</a>
+            <a href="#" class="social-link">TWITCH</a>
+            <a href="#" class="social-link">IG</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- KANHNA -->
+      <div class="player-card reveal">
+        <div class="player-avatar">
+          <div class="player-avatar-letter">K</div>
+        </div>
+        <div class="player-info">
+          <div class="player-tag">Kanhna</div>
+          <div class="player-role">Support / Lurker</div>
+          <div class="player-bio">
+            The silent threat. Kanhna's support utility and lurking game intelligence keep opponents always guessing. Masters of positioning and game-sense beyond their years.
+          </div>
+          <div class="player-social">
+            <a href="#" class="social-link">TW</a>
+            <a href="#" class="social-link">IG</a>
+            <a href="#" class="social-link">YT</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- SAM -->
+      <div class="player-card reveal">
+        <div class="player-avatar">
+          <div class="player-avatar-letter">SM</div>
+        </div>
+        <div class="player-info">
+          <div class="player-tag">Sam</div>
+          <div class="player-role">Rifler / Flex</div>
+          <div class="player-bio">
+            The glue. Sam adapts to any role, filling gaps and clutching rounds when it counts most. Highest clutch rate on the roster — when the pressure is on, Sam rises.
+          </div>
+          <div class="player-social">
+            <a href="#" class="social-link">TW</a>
+            <a href="#" class="social-link">TWITCH</a>
+            <a href="#" class="social-link">IG</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- TOURNAMENTS -->
+  <section id="tournaments">
+    <div class="tournaments-inner">
+      <div class="reveal">
+        <div class="section-label">// 03 — Track Record</div>
+        <h2 class="section-title">TOURNAMENTS &amp; <span class="accent">ACHIEVEMENTS</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="tournament-table-wrap reveal">
+        <table class="tournament-table">
+          <thead>
+            <tr>
+              <th>Event</th>
+              <th>Game</th>
+              <th>Date</th>
+              <th>Place</th>
+              <th>Prize</th>
+              <th>Region</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Regional Invitational 2024</td>
+              <td>Valorant</td>
+              <td>Nov 2024</td>
+              <td><span class="place-badge place-1">1st</span></td>
+              <td class="prize-amount">$15,000</td>
+              <td>South Asia</td>
+            </tr>
+            <tr>
+              <td>Neon Cup Spring 2024</td>
+              <td>CS2</td>
+              <td>Apr 2024</td>
+              <td><span class="place-badge place-2">2nd</span></td>
+              <td class="prize-amount">$8,000</td>
+              <td>International</td>
+            </tr>
+            <tr>
+              <td>Clutch City Championship</td>
+              <td>Valorant</td>
+              <td>Feb 2024</td>
+              <td><span class="place-badge place-1">1st</span></td>
+              <td class="prize-amount">$12,000</td>
+              <td>National</td>
+            </tr>
+            <tr>
+              <td>Steel Nerves Open 2023</td>
+              <td>CS2</td>
+              <td>Oct 2023</td>
+              <td><span class="place-badge place-3">3rd</span></td>
+              <td class="prize-amount">$4,500</td>
+              <td>Regional</td>
+            </tr>
+            <tr>
+              <td>Rising Stars Invitational</td>
+              <td>Valorant</td>
+              <td>Jul 2023</td>
+              <td><span class="place-badge place-2">2nd</span></td>
+              <td class="prize-amount">$3,200</td>
+              <td>Regional</td>
+            </tr>
+            <tr>
+              <td>Rookie Rumble 2023</td>
+              <td>CS2</td>
+              <td>Mar 2023</td>
+              <td><span class="place-badge place-1">1st</span></td>
+              <td class="prize-amount">$2,500</td>
+              <td>National</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- MEDIA -->
+  <section id="media">
+    <div class="section-center reveal">
+      <div class="section-label">// 04 — Highlights &amp; Gallery</div>
+      <h2 class="section-title">MEDIA <span class="neon">GALLERY</span></h2>
+      <div class="section-divider"></div>
+      <p style="color: var(--muted); max-width: 500px; margin: 0 auto;">
+        Match highlights, team moments, tournament coverage, and behind-the-scenes content.
+      </p>
+    </div>
+    <div style="height: 3rem;"></div>
+    <div class="media-grid">
+      <div class="media-card reveal">
+        <div class="media-inner">
+          <div class="media-icon">🎬</div>
+          <div class="media-label">Regional Invitational Finals</div>
+        </div>
+        <div class="media-overlay">▶</div>
+      </div>
+      <div class="media-card reveal">
+        <div class="media-inner">
+          <div class="media-icon">📸</div>
+          <div class="media-label">Team Bootcamp 2024</div>
+        </div>
+        <div class="media-overlay">▶</div>
+      </div>
+      <div class="media-card reveal">
+        <div class="media-inner">
+          <div class="media-icon">🎬</div>
+          <div class="media-label">Goten's Ace Round Clip</div>
+        </div>
+        <div class="media-overlay">▶</div>
+      </div>
+      <div class="media-card reveal">
+        <div class="media-inner">
+          <div class="media-icon">📸</div>
+          <div class="media-label">Championship Trophy Ceremony</div>
+        </div>
+        <div class="media-overlay">▶</div>
+      </div>
+      <div class="media-card reveal">
+        <div class="media-inner">
+          <div class="media-icon">🎬</div>
+          <div class="media-label">Sensi 1v4 Clutch — Neon Cup</div>
+        </div>
+        <div class="media-overlay">▶</div>
+      </div>
+      <div class="media-card reveal">
+        <div class="media-inner">
+          <div class="media-icon">📸</div>
+          <div class="media-label">SprayGod — Entry Frag Montage</div>
+        </div>
+        <div class="media-overlay">▶</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STREAMS -->
+  <section id="streams">
+    <div class="streams-inner">
+      <div class="reveal">
+        <div class="section-label">// 05 — Live &amp; VODs</div>
+        <h2 class="section-title">LIVE <span class="accent">STREAMS</span></h2>
+        <div class="section-divider"></div>
+      </div>
+      <div class="stream-embed-grid reveal">
+        <div class="stream-main">
+          <iframe
+            id="twitchEmbed"
+            src="https://player.twitch.tv/?channel=wildfangesports&parent=wildfang.gg&autoplay=false"
+            allowfullscreen>
+          </iframe>
+          <div class="stream-placeholder" id="streamPlaceholder">
+            <div class="live-dot"></div>
+            <div style="font-family: var(--font-head); font-size: 1.2rem; margin-bottom: 0.5rem;">WILD FANG LIVE</div>
+            <div style="font-family: var(--font-mono); font-size: 0.75rem; color: var(--muted); letter-spacing: 0.1em;">twitch.tv/wildfangesports</div>
+            <div style="margin-top: 1.5rem;">
+              <a href="https://twitch.tv/wildfangesports" target="_blank" class="btn btn-red" style="font-size: 0.75rem; padding: 0.6rem 1.5rem;">Watch on Twitch ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="stream-sidebar">
+          <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--neon); letter-spacing: 0.15em; text-transform: uppercase; margin-bottom: 0.5rem;">Recent Streams</div>
+          <div class="stream-card" onclick="showToast('Opening VOD...')">
+            <div class="stream-thumb">🎮</div>
+            <div class="stream-meta">
+              <div class="stream-title">Regional Invitational — Grand Finals</div>
+              <div class="stream-channel">wildfangesports · 12h ago</div>
+            </div>
+          </div>
+          <div class="stream-card" onclick="showToast('Opening VOD...')">
+            <div class="stream-thumb">🎮</div>
+            <div class="stream-meta">
+              <div class="stream-title">Ranked Grind — Road to Top 10</div>
+              <div class="stream-channel">sensi_wf · 1d ago</div>
+            </div>
+          </div>
+          <div class="stream-card" onclick="showToast('Opening VOD...')">
+            <div class="stream-thumb">🎮</div>
+            <div class="stream-meta">
+              <div class="stream-title">Entry Frag Tactics with SprayGod</div>
+              <div class="stream-channel">spraygod_wf · 2d ago</div>
+            </div>
+          </div>
+          <div class="stream-card" onclick="showToast('Opening VOD...')">
+            <div class="stream-thumb">🎮</div>
+            <div class="stream-meta">
+              <div class="stream-title">IGL POV — Neon Cup Semifinal</div>
+              <div class="stream-channel">goten_wf · 4d ago</div>
+            </div>
+          </div>
+          <a href="https://youtube.com/@wildfang" target="_blank" class="btn btn-outline" style="font-size: 0.78rem; padding: 0.65rem 1.2rem; text-align: center; display: block; text-decoration: none;">YouTube Channel ↗</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SPONSORS -->
+  <section id="sponsors">
+    <div class="sponsors-inner">
+      <div class="reveal">
+        <div class="section-label">// 06 — Partners</div>
+        <h2 class="section-title">SPONSORS &amp; <span class="neon">PARTNERS</span></h2>
+        <div class="section-divider"></div>
+        <p style="color: var(--muted); max-width: 600px; margin-bottom: 3rem;">
+          Wild Fang partners with brands that share our passion for gaming excellence. Our sponsors fuel our competitive journey and help us build the community we love.
+        </p>
+      </div>
+      <div class="sponsor-tiers reveal">
+        <div>
+          <div class="sponsor-tier-label">⚡ Title Sponsors</div>
+          <div class="sponsor-row">
+            <div class="sponsor-logo gold">NEXACORE</div>
+            <div class="sponsor-logo gold">APEX GEAR</div>
+          </div>
+        </div>
+        <div>
+          <div class="sponsor-tier-label">◆ Premium Sponsors</div>
+          <div class="sponsor-row">
+            <div class="sponsor-logo silver">VORTEX TECH</div>
+            <div class="sponsor-logo silver">STEALTH AUDIO</div>
+            <div class="sponsor-logo silver">PIXEL ENERGY</div>
+          </div>
+        </div>
+        <div>
+          <div class="sponsor-tier-label">○ Community Partners</div>
+          <div class="sponsor-row">
+            <div class="sponsor-logo partner">GAMEZONE.GG</div>
+            <div class="sponsor-logo partner">NETFRAG CO.</div>
+            <div class="sponsor-logo partner">CLUTCH DROPS</div>
+            <div class="sponsor-logo partner">ARENA HUB</div>
+          </div>
+        </div>
+      </div>
+      <div style="margin-top: 4rem; text-align: center;" class="reveal">
+        <p style="color: var(--muted); margin-bottom: 1.5rem; font-family: var(--font-mono); font-size: 0.82rem; letter-spacing: 0.1em;">INTERESTED IN PARTNERING WITH WILD FANG?</p>
+        <a href="#contact" class="btn btn-outline">Become a Sponsor →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MERCH -->
+  <section id="merch">
+    <div class="merch-inner">
+      <div class="section-center reveal">
+        <div class="section-label">// 07 — Official Store</div>
+        <h2 class="section-title">WILD FANG <span class="accent">MERCH</span></h2>
+        <div class="section-divider"></div>
+        <p style="color: var(--muted); max-width: 520px; margin: 0 auto;">
+          Rep the fang. Every item is official Wild Fang gear — wear what the pros wear and show the world where your loyalty lies.
+        </p>
+      </div>
+      <div style="height: 3rem;"></div>
+      <div class="merch-grid">
+
+        <!-- JERSEY -->
+        <div class="merch-card reveal">
+          <div class="merch-img" style="background: url('https://images.unsplash.com/photo-1578327205520-f7ff2018fe16?w=400&h=400&fit=crop') center/cover;">
+            <span class="merch-badge new">New Drop</span>
+          </div>
+          <div class="merch-info">
+            <div class="merch-name">WF Pro Jersey 2025</div>
+            <div class="merch-desc">Official team competition jersey. Lightweight moisture-wicking fabric with embroidered Wild Fang logo and player number option.</div>
+            <div class="merch-sizes">
+              <span class="size-chip">XS</span>
+              <span class="size-chip active">S</span>
+              <span class="size-chip">M</span>
+              <span class="size-chip">L</span>
+              <span class="size-chip">XL</span>
+            </div>
+            <div class="merch-footer">
+              <div class="merch-price"><small>$79</small>$59</div>
+              <button class="merch-btn" onclick="addToCart('WF Pro Jersey 2025')">ADD TO CART</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- HOODIE -->
+        <div class="merch-card reveal">
+          <div class="merch-img" style="background: url('https://images.unsplash.com/photo-1556821552-7f41c5d440db?w=400&h=400&fit=crop') center/cover;">
+            <span class="merch-badge">Best Seller</span>
+          </div>
+          <div class="merch-info">
+            <div class="merch-name">Wild Fang Hoodie</div>
+            <div class="merch-desc">Premium heavyweight cotton-poly blend hoodie. Kangaroo pocket, embroidered WF crest on chest, fang graphic on back.</div>
+            <div class="merch-sizes">
+              <span class="size-chip">S</span>
+              <span class="size-chip">M</span>
+              <span class="size-chip active">L</span>
+              <span class="size-chip">XL</span>
+              <span class="size-chip">2XL</span>
+            </div>
+            <div class="merch-footer">
+              <div class="merch-price">$65</div>
+              <button class="merch-btn" onclick="addToCart('Wild Fang Hoodie')">ADD TO CART</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- CAP -->
+        <div class="merch-card reveal">
+          <div class="merch-img" style="background: url('https://images.unsplash.com/photo-1606228174351-8b1f5650d351?w=400&h=400&fit=crop') center/cover;">
+          </div>
+          <div class="merch-info">
+            <div class="merch-name">WF Snapback Cap</div>
+            <div class="merch-desc">6-panel snapback with 3D embroidered Wild Fang wordmark. One size fits all. Available in black/red and black/neon variants.</div>
+            <div class="merch-sizes">
+              <span class="size-chip active">Black / Red</span>
+              <span class="size-chip">Black / Neon</span>
+            </div>
+            <div class="merch-footer">
+              <div class="merch-price">$35</div>
+              <button class="merch-btn" onclick="addToCart('WF Snapback Cap')">ADD TO CART</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- MOUSEPAD -->
+        <div class="merch-card reveal">
+          <div class="merch-img" style="background: url('https://images.unsplash.com/photo-1527814050087-3793815479db?w=400&h=400&fit=crop') center/cover;">
+            <span class="merch-badge new">New</span>
+          </div>
+          <div class="merch-info">
+            <div class="merch-name">WF XL Desk Mousepad</div>
+            <div class="merch-desc">900×400mm extended gaming mousepad. Speed surface with anti-slip rubber base. Full Wild Fang art print. Built for precision.</div>
+            <div class="merch-sizes">
+              <span class="size-chip active">XL (900×400)</span>
+              <span class="size-chip">XXL (1200×500)</span>
+            </div>
+            <div class="merch-footer">
+              <div class="merch-price">$42</div>
+              <button class="merch-btn" onclick="addToCart('WF XL Desk Mousepad')">ADD TO CART</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- TSHIRT -->
+        <div class="merch-card reveal">
+          <div class="merch-img" style="background: url('https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=400&h=400&fit=crop') center/cover;">
+          </div>
+          <div class="merch-info">
+            <div class="merch-name">Fang Logo Tee</div>
+            <div class="merch-desc">Classic 100% cotton tee with oversized Wild Fang graphic. Street-ready, tournament-approved. Unisex fit — wear it anywhere.</div>
+            <div class="merch-sizes">
+              <span class="size-chip">XS</span>
+              <span class="size-chip">S</span>
+              <span class="size-chip active">M</span>
+              <span class="size-chip">L</span>
+              <span class="size-chip">XL</span>
+            </div>
+            <div class="merch-footer">
+              <div class="merch-price">$29</div>
+              <button class="merch-btn" onclick="addToCart('Fang Logo Tee')">ADD TO CART</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- BUNDLE -->
+        <div class="merch-card reveal">
+          <div class="merch-img" style="background: url('https://images.unsplash.com/photo-1528217057411-174531bedb50?w=400&h=400&fit=crop') center/cover;">
+            <span class="merch-badge" style="background: linear-gradient(90deg, var(--red), var(--neon)); color: #fff;">Limited</span>
+          </div>
+          <div class="merch-info">
+            <div class="merch-name">Wild Fang Starter Bundle</div>
+            <div class="merch-desc">Jersey + Hoodie + Cap + Mousepad. The complete Wild Fang loadout. Limited to 100 bundles. Save $45 vs. buying separately.</div>
+            <div class="merch-sizes">
+              <span class="size-chip active">Bundle — Pick Sizes at Checkout</span>
+            </div>
+            <div class="merch-footer">
+              <div class="merch-price"><small>$201</small>$156</div>
+              <button class="merch-btn" onclick="addToCart('Wild Fang Starter Bundle')">ADD TO CART</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Similar Products Section -->
+      <div style="margin-top: 5rem; padding-top: 3rem; border-top: 1px solid var(--border);" class="reveal">
+        <div style="text-align: center; margin-bottom: 2rem;">
+          <div class="section-label" style="color: var(--muted);">SPOTLIGHT // Featured Gaming Gear from Partners</div>
+          <h3 style="font-family: var(--font-head); font-size: 1.8rem; font-weight: 700; margin-top: 0.5rem; color: var(--white);">SIMILAR <span style="color: var(--neon);">PRODUCTS</span></h3>
+          <p style="color: var(--muted); max-width: 500px; margin: 1rem auto;">Checkout what other pro teams and players are wearing. Top quality gaming apparel from our trusted partners.</p>
+        </div>
+        
+        <div class="merch-grid" style="margin-top: 2rem;">
+          
+          <!-- Partner Product 1 -->
+          <div class="merch-card reveal" style="opacity: 0.85;">
+            <div class="merch-img" style="background: url('https://images.unsplash.com/photo-1539185441766-c8dc248e7d8f?w=400&h=400&fit=crop') center/cover;"></div>
+            <div class="merch-info" style="padding-bottom: 0.75rem;">
+              <div style="font-size: 0.7rem; color: var(--neon); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.3rem;">PARTNER GEAR</div>
+              <div class="merch-name">Pro Gaming Hoodie — Dark Edition</div>
+              <div class="merch-desc" style="font-size: 0.8rem;">Performance-grade hoodie from NEXACORE. Moisture-wicking, tournament-approved.</div>
+              <div class="merch-footer">
+                <div class="merch-price">$72</div>
+                <button class="merch-btn" onclick="showToast('Redirecting to NEXACORE store...')">VIEW →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Partner Product 2 -->
+          <div class="merch-card reveal" style="opacity: 0.85;">
+            <div class="merch-img" style="background: url('https://images.unsplash.com/photo-1581578236116-8a1babbb92fe?w=400&h=400&fit=crop') center/cover;"></div>
+            <div class="merch-info" style="padding-bottom: 0.75rem;">
+              <div style="font-size: 0.7rem; color: var(--neon); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.3rem;">PARTNER GEAR</div>
+              <div class="merch-name">Esports Jersey — Red Chrome</div>
+              <div class="merch-desc" style="font-size: 0.8rem;">Official tournament-ready jersey from APEX GEAR. Lightweight and breathable.</div>
+              <div class="merch-footer">
+                <div class="merch-price">$55</div>
+                <button class="merch-btn" onclick="showToast('Redirecting to APEX GEAR store...')">VIEW →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Partner Product 3 -->
+          <div class="merch-card reveal" style="opacity: 0.85;">
+            <div class="merch-img" style="background: url('https://images.unsplash.com/photo-1605100804763-247f67b3557e?w=400&h=400&fit=crop') center/cover;"></div>
+            <div class="merch-info" style="padding-bottom: 0.75rem;">
+              <div style="font-size: 0.7rem; color: var(--neon); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.3rem;">PARTNER GEAR</div>
+              <div class="merch-name">Gaming Beanie — Stealth Collection</div>
+              <div class="merch-desc" style="font-size: 0.8rem;">Premium knit beanie by STEALTH AUDIO. Comfort meets style for serious gamers.</div>
+              <div class="merch-footer">
+                <div class="merch-price">$28</div>
+                <button class="merch-btn" onclick="showToast('Redirecting to partner store...')">VIEW →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Partner Product 4 -->
+          <div class="merch-card reveal" style="opacity: 0.85;">
+            <div class="merch-img" style="background: url('https://images.unsplash.com/photo-1551028719-00167b16ebc5?w=400&h=400&fit=crop') center/cover;"></div>
+            <div class="merch-info" style="padding-bottom: 0.75rem;">
+              <div style="font-size: 0.7rem; color: var(--neon); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.3rem;">PARTNER GEAR</div>
+              <div class="merch-name">Crew Neck Gaming Tee</div>
+              <div class="merch-desc" style="font-size: 0.8rem;">100% organic cotton. Available in multiple colorways. Ultra comfortable fit.</div>
+              <div class="merch-footer">
+                <div class="merch-price">$32</div>
+                <button class="merch-btn" onclick="showToast('Redirecting to partner store...')">VIEW →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Partner Product 5 -->
+          <div class="merch-card reveal" style="opacity: 0.85;">
+            <div class="merch-img" style="background: url('https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=400&h=400&fit=crop') center/cover;"></div>
+            <div class="merch-info" style="padding-bottom: 0.75rem;">
+              <div style="font-size: 0.7rem; color: var(--neon); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.3rem;">PARTNER GEAR</div>
+              <div class="merch-name">Pro Snapback — Carbon Black</div>
+              <div class="merch-desc" style="font-size: 0.8rem;">Structured snapback with metal adjustor. Worn by pro teams worldwide.</div>
+              <div class="merch-footer">
+                <div class="merch-price">$38</div>
+                <button class="merch-btn" onclick="showToast('Redirecting to partner store...')">VIEW →</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Partner Product 6 -->
+          <div class="merch-card reveal" style="opacity: 0.85;">
+            <div class="merch-img" style="background: url('https://images.unsplash.com/photo-1578327205777-eeb76f12b13b?w=400&h=400&fit=crop') center/cover;"></div>
+            <div class="merch-info" style="padding-bottom: 0.75rem;">
+              <div style="font-size: 0.7rem; color: var(--neon); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 0.3rem;">PARTNER GEAR</div>
+              <div class="merch-name">Track Jacket — Retro Gaming</div>
+              <div class="merch-desc" style="font-size: 0.8rem;">Classic retro gaming aesthetic meets modern performance. Limited edition drop.</div>
+              <div class="merch-footer">
+                <div class="merch-price">$85</div>
+                <button class="merch-btn" onclick="showToast('Redirecting to partner store...')">VIEW →</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Cart Counter -->
+      <div class="merch-cta reveal">
+        <div id="cartInfo" style="font-family: var(--font-mono); font-size: 0.8rem; color: var(--muted); margin-bottom: 1.2rem; display:none;">
+          🛒 <span id="cartCount">0</span> item(s) in cart
+        </div>
+        <a href="#" class="btn btn-red" onclick="showToast('Redirecting to checkout...')">View Full Store →</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- JOIN / TRYOUTS -->
+  <section id="join">
+    <div class="join-inner">
+      <div class="reveal">
+        <div class="section-label">// 08 — Tryouts</div>
+        <h2 class="section-title">JOIN <span class="accent">THE TEAM</span></h2>
+        <div class="section-divider"></div>
+        <p style="color: var(--muted);">
+          Think you have what it takes to wear the Wild Fang jersey? We're always looking for exceptional talent across multiple titles. Fill out the form below and our coaching staff will review your application.
+        </p>
+      </div>
+      <form class="form-grid reveal" onsubmit="handleTryout(event)">
+        <div class="form-group">
+          <label for="gamerTag">Gamer Tag *</label>
+          <input type="text" id="gamerTag" placeholder="Your in-game name" required>
+        </div>
+        <div class="form-group">
+          <label for="realName">Real Name *</label>
+          <input type="text" id="realName" placeholder="Full name" required>
+        </div>
+        <div class="form-group">
+          <label for="email">Email Address *</label>
+          <input type="email" id="email" placeholder="you@domain.com" required>
+        </div>
+        <div class="form-group">
+          <label for="age">Age *</label>
+          <input type="number" id="age" placeholder="e.g. 20" min="13" max="40" required>
+        </div>
+        <div class="form-group">
+          <label for="game">Primary Game *</label>
+          <select id="game" required>
+            <option value="">Select a game</option>
+            <option>Valorant</option>
+            <option>CS2 (Counter-Strike 2)</option>
+            <option>Apex Legends</option>
+            <option>Fortnite</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="role">Preferred Role *</label>
+          <select id="role" required>
+            <option value="">Select a role</option>
+            <option>In-Game Leader (IGL)</option>
+            <option>Entry Fragger</option>
+            <option>Support / Utility</option>
+            <option>Sniper / AWPer</option>
+            <option>Rifler / Flex</option>
+            <option>Lurker</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label for="rank">Current Rank / Rating</label>
+          <input type="text" id="rank" placeholder="e.g. Immortal 2 / Global Elite">
+        </div>
+        <div class="form-group">
+          <label for="experience">Tournament Experience</label>
+          <input type="text" id="experience" placeholder="e.g. 3 years, national qualifiers">
+        </div>
+        <div class="form-group full">
+          <label for="bio">Why do you want to join Wild Fang? *</label>
+          <textarea id="bio" placeholder="Tell us about your playstyle, achievements, and what makes you stand out..." required></textarea>
+        </div>
+        <div class="form-group">
+          <label for="tracker">Tracker / Profile URL</label>
+          <input type="url" id="tracker" placeholder="https://tracker.gg/your-profile">
+        </div>
+        <div class="form-group">
+          <label for="social">Social / Stream Link</label>
+          <input type="url" id="social" placeholder="Twitch / YouTube / Twitter link">
+        </div>
+        <div class="form-submit full">
+          <button type="submit" class="btn btn-red">⚡ Submit Application</button>
+          <p class="form-note">Applications are reviewed within 5–7 business days. Selected candidates will be contacted for a trial session.</p>
+        </div>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-inner">
+      <div class="reveal">
+        <div class="section-label">// 09 — Get In Touch</div>
+        <h2 class="section-title">CONTACT <span class="neon">US</span></h2>
+        <div class="section-divider"></div>
+        <p>Reach out for sponsorship inquiries, media requests, event bookings, or any other business matters.</p>
+        <div style="margin-top: 2rem;">
+          <div class="contact-item">
+            <div class="contact-icon">✉</div>
+            <div>
+              <div class="contact-item-label">Email</div>
+              <div class="contact-item-value">contact@wildfang.gg</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">💼</div>
+            <div>
+              <div class="contact-item-label">Sponsorships</div>
+              <div class="contact-item-value">sponsors@wildfang.gg</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">📣</div>
+            <div>
+              <div class="contact-item-label">Media / Press</div>
+              <div class="contact-item-value">media@wildfang.gg</div>
+            </div>
+          </div>
+          <div class="contact-item">
+            <div class="contact-icon">🎮</div>
+            <div>
+              <div class="contact-item-label">Discord</div>
+              <div class="contact-item-value">discord.gg/wildfang</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <form class="reveal" style="display: flex; flex-direction: column; gap: 1.25rem;" onsubmit="handleContact(event)">
+        <div style="font-family: var(--font-mono); font-size: 0.72rem; color: var(--neon); letter-spacing: 0.2em; text-transform: uppercase; margin-bottom: 0.5rem;">Send a Message</div>
+        <div class="form-group">
+          <label for="cName">Your Name *</label>
+          <input type="text" id="cName" placeholder="Name" required>
+        </div>
+        <div class="form-group">
+          <label for="cEmail">Email *</label>
+          <input type="email" id="cEmail" placeholder="you@email.com" required>
+        </div>
+        <div class="form-group">
+          <label for="cSubject">Subject</label>
+          <input type="text" id="cSubject" placeholder="Sponsorship / Media / General Inquiry">
+        </div>
+        <div class="form-group">
+          <label for="cMsg">Message *</label>
+          <textarea id="cMsg" placeholder="Your message..." required style="min-height: 140px;"></textarea>
+        </div>
+        <button type="submit" class="btn btn-outline" style="align-self: flex-start;">Send Message →</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="footer-logo">WILD<span>FANG</span></div>
+        <div class="footer-tagline">// UNLEASH THE BEAST</div>
+        <p style="color: var(--muted); font-size: 0.88rem; margin-top: 1rem; max-width: 260px; line-height: 1.6;">
+          Professional esports. Elite competition. Community built on passion.
+        </p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#roster">Roster</a></li>
+          <li><a href="#tournaments">Tournaments</a></li>
+          <li><a href="#media">Media</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Organization</h4>
+        <ul>
+          <li><a href="#streams">Live Streams</a></li>
+          <li><a href="#sponsors">Sponsors</a></li>
+          <li><a href="#join">Join Us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Social</h4>
+        <ul>
+          <li><a href="#">Twitter / X</a></li>
+          <li><a href="#">Instagram</a></li>
+          <li><a href="#">Twitch</a></li>
+          <li><a href="#">YouTube</a></li>
+          <li><a href="#">Discord</a></li>
+          <li><a href="#">TikTok</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Wild Fang Esports. All rights reserved.</p>
+      <p style="font-family: var(--font-mono); font-size: 0.72rem;">WILD FANG · UNLEASH THE BEAST</p>
+    </div>
+  </footer>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
